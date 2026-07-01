@@ -3,7 +3,7 @@ import axios from "axios";
 import { io } from "socket.io-client";
 import "./App.css";
 
-const API_URL = "https://smart-glasses-production-289e.up.railway.app";
+const API_URL = "smart-glasses-production-289e.up.railway.app";
 
 // Ganti IP ini sesuai IP ESP32 kamu (cek Serial Monitor)
 const ESP32_IP = "10.28.230.72";
